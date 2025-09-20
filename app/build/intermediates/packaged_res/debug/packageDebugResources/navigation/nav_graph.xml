@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/testFragment">
+
+    <fragment
+        android:id="@+id/testFragment"
+        android:name="com.healthcare.companion.fragments.TestFragment"
+        android:label="Test"
+        tools:layout="@layout/fragment_test" />
+
+    <fragment
+        android:id="@+id/woundDiagnosisFragment"
+        android:name="com.healthcare.companion.fragments.WoundDiagnosisFragment"
+        android:label="@string/wound_diagnosis"
+        tools:layout="@layout/fragment_wound_diagnosis" />
+        
+    <fragment
+        android:id="@+id/emergencyFragment"
+        android:name="com.healthcare.companion.fragments.EmergencyFragment"
+        android:label="@string/emergency"
+        tools:layout="@layout/fragment_emergency" />
+        
+    <fragment
+        android:id="@+id/chatbotFragment"
+        android:name="com.healthcare.companion.fragments.ChatbotFragment"
+        android:label="@string/ai_chatbot"
+        tools:layout="@layout/fragment_chatbot" />
+        
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.healthcare.companion.fragments.ProfileFragment"
+        android:label="@string/profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Healthcare Companion</string>
+    <string name="wound_diagnosis">Wound Diagnosis</string>
+    <string name="emergency">Emergency</string>
+    <string name="ai_chatbot">AI Assistant</string>
+    <string name="profile">Profile</string>
+    
+    <!-- Wound Diagnosis -->
+    <string name="capture_wound">Capture Wound</string>
+    <string name="analyzing_wound">Analyzing wound...</string>
+    <string name="wound_type">Wound Type: %1$s</string>
+    <string name="recommended_medicine">Recommended Medicine</string>
+    <string name="ayurvedic_remedy">Ayurvedic Remedy</string>
+    
+    <!-- Emergency -->
+    <string name="capture_accident">Capture Accident Scene</string>
+    <string name="sending_alert">Sending emergency alert...</string>
+    <string name="alert_sent">Emergency alert sent to nearby hospitals</string>
+    <string name="location_permission_required">Location permission required for emergency alerts</string>
+    
+    <!-- Chatbot -->
+    <string name="ask_question">Ask a healthcare question...</string>
+    <string name="send">Send</string>
+    <string name="typing">AI is typing...</string>
+    
+    <!-- Common -->
+    <string name="permission_required">Permission Required</string>
+    <string name="camera_permission_required">Camera permission is required to capture images</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading...</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+</resources>

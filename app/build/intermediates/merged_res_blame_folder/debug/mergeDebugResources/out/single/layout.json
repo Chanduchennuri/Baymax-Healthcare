@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-mergeDebugResources-61:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-mergeDebugResources-61:\\layout\\fragment_emergency.xml",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\fragment_emergency.xml"
+    },
+    {
+        "merged": "com.healthcare.companion.app-mergeDebugResources-61:/layout/activity_main.xml",
+        "source": "com.healthcare.companion.app-main-64:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-mergeDebugResources-61:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-mergeDebugResources-61:\\layout\\item_chat_message.xml",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\item_chat_message.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-mergeDebugResources-61:\\layout\\fragment_wound_diagnosis.xml",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\fragment_wound_diagnosis.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-mergeDebugResources-61:\\layout\\fragment_chatbot.xml",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\fragment_chatbot.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-mergeDebugResources-61:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-mergeDebugResources-61:\\layout\\fragment_test.xml",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\fragment_test.xml"
+    }
+]

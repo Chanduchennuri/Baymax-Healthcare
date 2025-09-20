@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\drawable_ic_chat.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\drawable\\ic_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\drawable_ic_ai.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\drawable\\ic_ai.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\layout_item_chat_message.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\item_chat_message.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\drawable_ic_success.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\drawable\\ic_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-xxxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\menu_bottom_navigation_menu.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\menu\\bottom_navigation_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\layout_fragment_chatbot.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\fragment_chatbot.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\drawable_ic_emergency.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\drawable\\ic_emergency.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.healthcare.companion.app-debug-62:/layout_activity_main.xml.flat",
+        "source": "com.healthcare.companion.app-main-64:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\layout-land_activity_main.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout-land\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\layout-sw600dp_activity_main.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout-sw600dp\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\drawable_ic_wound.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\drawable\\ic_wound.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\layout_fragment_emergency.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\fragment_emergency.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-xxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\layout_fragment_wound_diagnosis.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\fragment_wound_diagnosis.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\layout_fragment_test.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\fragment_test.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\drawable_ic_send.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\drawable\\ic_send.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\drawable_ic_camera.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\drawable_chat_bubble.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\drawable\\chat_bubble.xml"
+    },
+    {
+        "merged": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-debug-62:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\chand\\.gradle\\daemon\\8.14.3\\com.healthcare.companion.app-main-64:\\mipmap-xhdpi\\ic_launcher.xml"
+    }
+]

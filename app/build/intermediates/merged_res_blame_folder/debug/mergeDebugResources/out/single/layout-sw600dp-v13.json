@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.healthcare.companion.app-mergeDebugResources-61:/layout-sw600dp-v13/activity_main.xml",
+        "source": "com.healthcare.companion.app-main-64:/layout-sw600dp/activity_main.xml"
+    }
+]

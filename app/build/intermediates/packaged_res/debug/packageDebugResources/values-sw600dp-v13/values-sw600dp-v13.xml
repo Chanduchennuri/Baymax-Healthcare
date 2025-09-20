@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="card_margin">24dp</dimen>
+    <dimen name="card_padding">32dp</dimen>
+    <dimen name="icon_size_large">160dp</dimen>
+    <dimen name="icon_size_medium">120dp</dimen>
+    <dimen name="text_size_large">20sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+</resources>
